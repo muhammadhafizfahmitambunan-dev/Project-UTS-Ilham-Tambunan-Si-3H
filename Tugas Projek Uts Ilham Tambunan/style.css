@@ -1,0 +1,145 @@
+*{
+    background-color: #e8f0fe;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+body{
+    height: 100vh;
+}
+
+input{
+    border-radius: 10px;
+    color: #e8f0fe;
+    padding-bottom: 10px;
+}
+.pocong{
+     display: flex;
+     align-items: center;
+     gap: 760px;
+
+}
+
+.pintu{
+    width: 200px;
+    height: 150vh;
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    text-align: center;   
+}
+
+.pintu,a{
+  color:white ;
+  padding: 15px 15px;
+  text-decoration: none;
+  background-color: blue;
+  padding-bottom: 50px;
+  
+}
+
+a:hover{
+    background-color:rgb(129, 129, 239);
+    cursor:-moz-grabbing;
+}
+
+
+.welcome{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: blue;
+  color: wheat;
+  border-radius: 15px;
+  padding: 25px 50px;
+  transform: translateY(-540%);
+  width: 900px;
+  margin-left: 250px;
+
+}
+
+
+.welcome-text h1 {
+  margin: 0%;
+  font-size: 25px;
+  background-color: blue;
+  margin-bottom: 0%;
+}
+
+
+.welcome-text h2 {
+  margin:  0;
+  font-size: 20px;
+  background-color:blue;
+
+}
+
+.welcome-text p {
+  font-size: 18px;
+  margin-top: 0;
+  background-color: blue;
+  margin-bottom: 0%;
+}
+
+
+.welcome-image {
+  border-radius:100%;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  
+}
+
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 2fr 2fr 2.2fr;
+    gap: 10px;
+    transform: translateY(-1300%);
+    position: relative;
+    width: 80%;
+    height: 80px;
+    margin-left: 20%;    
+}
+
+.chart {
+    width: 100%;
+     flex-grow: 10;
+    object-fit: contain;
+}
+
+.manusia {
+    background: white;        
+    padding: 19px 19px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    padding-bottom: 50px;
+    height: 85%;
+    font-size: 12px;
+}
+
+.keset{
+    color:blue;
+    font-size: 15px;
+}
+
+
+.kuku{
+   align-items: center;
+   margin-top: -50%;
+   margin-left:250px ;
+    background: white;        
+    padding: 19px 19px;
+    border-radius: 10px;
+    padding-bottom: 0px;
+    height: 45%;
+    font-size: 15px;
+}
+.jendela {
+  display: flex;
+  background: local;
+}
+.hantu{
+  background-color:white;
+  color: blue;
+}
